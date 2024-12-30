@@ -1,0 +1,154 @@
+## 1st: Clone Project
+
+```.sh
+~$ git clone https://github.com/tinytrickz-official/avcnc.git
+```
+
+![Screenshot 2024-12-31 at 05 39 09](https://github.com/user-attachments/assets/d99a9269-2645-4e53-a8d7-5969979eefbc)
+
+## 2nd: Setup
+
+```sh
+~$ composer install
+```
+
+![Screenshot 2024-12-31 at 05 40 54](https://github.com/user-attachments/assets/d89ad847-96ee-440d-a0de-4799b955ec53)
+
+## 3rd: Create .gitignore
+
+Create file `.gitignore`
+
+![Screenshot 2024-12-31 at 05 43 15](https://github.com/user-attachments/assets/db5a98b6-2817-448b-8f4d-77fdd3ef0534)
+
+Fill the file, with 
+
+```.gitignore
+/.phpunit.cache
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+```
+
+## 4th: Install Spatie Laravel support HTML
+
+```.sh
+~$ composer require spatie/laravel-html
+```
+
+## 5th: Install UI
+
+```.sh
+~$ composer require laravel/ui
+```
+
+## 6th: Install Bootstrap Auth (template)
+
+```.sh
+~$ php artisan ui bootstrap --auth
+```
+
+![Screenshot 2024-12-31 at 06 01 27](https://github.com/user-attachments/assets/5ebf8c64-7fa7-4375-a581-a0f12c3eba04)
+
+## 7th: npm Install & Build
+
+```.sh
+~$ npm install
+~$ npm run build
+```
+
+## 8th: Create .env File in Project
+
+![Screenshot 2024-12-31 at 06 05 09](https://github.com/user-attachments/assets/9da2967d-4b92-480f-90b6-ab675ba26dcf)
+
+Fill the file, with
+
+```.env
+APP_NAME=Laravel
+APP_ENV=local
+APP_KEY=
+APP_DEBUG=true
+APP_TIMEZONE=UTC
+APP_URL=http://localhost
+
+APP_LOCALE=en
+APP_FALLBACK_LOCALE=en
+APP_FAKER_LOCALE=en_US
+
+APP_MAINTENANCE_DRIVER=file
+# APP_MAINTENANCE_STORE=database
+
+PHP_CLI_SERVER_WORKERS=4
+
+BCRYPT_ROUNDS=12
+
+LOG_CHANNEL=stack
+LOG_STACK=single
+LOG_DEPRECATIONS_CHANNEL=null
+LOG_LEVEL=debug
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=db_avcnc
+DB_USERNAME=root
+DB_PASSWORD=!!&21adi
+
+SESSION_DRIVER=database
+SESSION_LIFETIME=120
+SESSION_ENCRYPT=false
+SESSION_PATH=/
+SESSION_DOMAIN=null
+
+BROADCAST_CONNECTION=log
+FILESYSTEM_DISK=local
+QUEUE_CONNECTION=database
+
+CACHE_STORE=database
+CACHE_PREFIX=
+
+MEMCACHED_HOST=127.0.0.1
+
+REDIS_CLIENT=phpredis
+REDIS_HOST=127.0.0.1
+REDIS_PASSWORD=null
+REDIS_PORT=6379
+
+MAIL_MAILER=log
+MAIL_HOST=127.0.0.1
+MAIL_PORT=2525
+MAIL_USERNAME=null
+MAIL_PASSWORD=null
+MAIL_ENCRYPTION=null
+MAIL_FROM_ADDRESS="hello@example.com"
+MAIL_FROM_NAME="${APP_NAME}"
+
+AWS_ACCESS_KEY_ID=
+AWS_SECRET_ACCESS_KEY=
+AWS_DEFAULT_REGION=us-east-1
+AWS_BUCKET=
+AWS_USE_PATH_STYLE_ENDPOINT=false
+
+VITE_APP_NAME="${APP_NAME}"
+```
+
+Generate key with command `~$ php artisan key:generate`
+
