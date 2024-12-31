@@ -60,7 +60,7 @@ yarn-error.log
 ~$ composer require laravel/ui
 ```
 
-## 6th: Install Bootstrap Auth (template)
+## 6th: Install Bootstrap Auth (template) - Bisa di SKIP tahap ini
 
 ```.sh
 ~$ php artisan ui bootstrap --auth
@@ -79,6 +79,26 @@ Sebelum
 Sesudah
 
 ![Screenshot 2024-12-31 at 14 54 22](https://github.com/user-attachments/assets/b5062262-6438-495b-a421-92012c5190ba)
+
+
+```.vite.config.js
+import { defineConfig } from 'vite';
+import laravel from 'laravel-vite-plugin';
+
+export default defineConfig({
+    plugins: [
+        laravel({
+            input: [
+                'resources/css/app.css',
+                'resources/js/app.js',
+                'resources/sass/app.scss'
+            ],
+            refresh: true,
+        }),
+    ],
+});
+
+```
 
 ```.sh
 ~$ npm install
