@@ -154,5 +154,16 @@ Generate key with command `~$ php artisan key:generate`, kemudian jalankan comma
 
 ![Screenshot 2024-12-31 at 14 16 26](https://github.com/user-attachments/assets/905f857f-60c5-47cd-aed8-3b438efa3f89)
 
+Kemudian jalankan command `~$ php artisan serve`
 
+https://github.com/user-attachments/assets/4ea253d9-8af9-41f6-b43f-6dd24ef8388a
 
+Jika mengalami kendala seperti diatas kita hanya perlu menjalankan command `~$ npm run build`
+
+![Screenshot 2024-12-31 at 14 20 05](https://github.com/user-attachments/assets/84d917b2-71d0-4301-b84a-0d5999e594a4)
+
+Make sure tidak ada error dan cukup refresh kembali halaman terkait
+
+https://github.com/user-attachments/assets/01f8c539-bb1b-4ee7-a6fe-a59809e0c5b9
+
+Done.
