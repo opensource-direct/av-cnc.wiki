@@ -105,12 +105,12 @@ LOG_STACK=single
 LOG_DEPRECATIONS_CHANNEL=null
 LOG_LEVEL=debug
 
-DB_CONNECTION=mysql
+DB_CONNECTION=mysql <--- Server Database MySQL
 DB_HOST=127.0.0.1
 DB_PORT=3306
-DB_DATABASE=db_avcnc
-DB_USERNAME=root
-DB_PASSWORD=!!&21adi
+DB_DATABASE=db_evcnc2 <--- Nama Database (dibuat dulu di MySQL Server)
+DB_USERNAME=root <--- Username MySQL Server
+DB_PASSWORD=!!&21adi <--- Password MySQL Server
 
 SESSION_DRIVER=database
 SESSION_LIFETIME=120
@@ -150,5 +150,9 @@ AWS_USE_PATH_STYLE_ENDPOINT=false
 VITE_APP_NAME="${APP_NAME}"
 ```
 
-Generate key with command `~$ php artisan key:generate`
+Generate key with command `~$ php artisan key:generate`, kemudian jalankan command `~$ php artisan migrate`
+
+![Screenshot 2024-12-31 at 14 16 26](https://github.com/user-attachments/assets/905f857f-60c5-47cd-aed8-3b438efa3f89)
+
+
 
