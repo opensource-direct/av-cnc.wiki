@@ -1,10 +1,8 @@
-## 1st: Clone Project
+## 1st: Download project dari Release v1.0
 
-```.sh
-~$ git clone https://github.com/tinytrickz-official/avcnc.git
-```
+![Screenshot 2024-12-31 at 14 57 18](https://github.com/user-attachments/assets/a29ba276-a87e-4f11-88f3-9be7cbb5d95f)
 
-![Screenshot 2024-12-31 at 05 39 09](https://github.com/user-attachments/assets/d99a9269-2645-4e53-a8d7-5969979eefbc)
+Ekstrak file .zip tersebut, kemudian buka dengan VSCode, kemudian buka terminal dan ikuti step-step dibawah ini
 
 ## 2nd: Setup
 
