@@ -1,5 +1,7 @@
 ## 1st: Download project dari Release v1.0
 
+Berikut linknya: https://github.com/tinytrickz-official/avcnc/releases/tag/v1.0
+
 ![Screenshot 2024-12-31 at 14 57 18](https://github.com/user-attachments/assets/a29ba276-a87e-4f11-88f3-9be7cbb5d95f)
 
 Ekstrak file .zip tersebut, kemudian buka dengan VSCode, kemudian buka terminal dan ikuti step-step dibawah ini
