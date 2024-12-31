@@ -70,6 +70,16 @@ yarn-error.log
 
 ## 7th: npm Install & Build
 
+Lengkapi file berikut dari yang sebelum dan sesudah seperti berikut
+
+Sebelum
+
+![Screenshot 2024-12-31 at 14 53 50](https://github.com/user-attachments/assets/b3a5900c-bad9-4e1e-b62c-315bb72d8c38)
+
+Sesudah
+
+![Screenshot 2024-12-31 at 14 54 22](https://github.com/user-attachments/assets/b5062262-6438-495b-a421-92012c5190ba)
+
 ```.sh
 ~$ npm install
 ~$ npm run build
